@@ -1,0 +1,254 @@
+{
+  "schemaVersion": "1.0.0",
+  "worksheetVersion": "1.0.0",
+  "rubricVersion": "1.0.0",
+  "team": {
+    "name": "Info20",
+    "date": "2026-11-11",
+    "track": "memorias",
+    "repository": "",
+    "declaration": true
+  },
+  "members": [
+    {
+      "id": "m-28dde724-d945-400b-b271-45816560d3ea",
+      "name": "Kaio Rian de Sousa Pereira ",
+      "role": "Observador",
+      "contribution": "Eu fiquei responsável por apresentar a situação fictícia para o grupo e explicar o objetivo da simulação. Também participei da análise do relato e das discussões sobre como conduzir a situação com respeito.",
+      "improvement": "Ajudei a pensar em perguntas mais claras e respeitosas, para compreender a história da comunidade quilombola sem induzir respostas.",
+      "risk": "Percebi que devemos respeitar a memória e a cultura da comunidade quilombola, evitando julgamentos, preconceitos e perguntas que possam causar desconforto.",
+      "learning": "Preciso aprender mais sobre a história e a cultura quilombola e desenvolver melhores formas de fazer perguntas respeitosas.",
+      "reviewed": true
+    },
+    {
+      "id": "m-d4a31bd4-f6fb-40da-9506-d4b521a29986",
+      "name": "Vivian Tais Silva dos Santos",
+      "role": "entrevistador",
+      "contribution": "Eu participei da análise da situação apresentada, contribuindo com ideias e observações para melhorar a abordagem da simulação.",
+      "improvement": "Ajudei a melhorar a forma de perguntar sobre as lembranças e a história da comunidade, deixando as perguntas mais simples, claras e respeitosas.",
+      "risk": "Percebi que é importante não desvalorizar as histórias dos moradores e ter cuidado para não reproduzir preconceitos sobre a comunidade quilombola.",
+      "learning": "Preciso aprender mais sobre a cultura quilombola e sobre como valorizar as histórias e experiências das comunidades tradicionais.",
+      "reviewed": true
+    },
+    {
+      "id": "m-faeaf319-ba18-4ad5-998c-2dd1e79303f2",
+      "name": "Danielle Vieira Lima Corrêa",
+      "role": "Responsável ",
+      "contribution": "Eu participei da discussão em grupo, analisando o exemplo apresentado e contribuindo com sugestões para que a simulação fosse realizada de maneira adequada.",
+      "improvement": "Ajudei a pensar em uma abordagem que respeitasse a história do morador fictício, evitando perguntas invasivas ou que influenciassem suas respostas.",
+      "risk": "Percebi que precisamos ter cuidado ao trabalhar com relatos históricos, respeitando a identidade, a cultura e a memória da comunidade quilombola.",
+      "learning": "Preciso aprender mais sobre a história das comunidades quilombolas e desenvolver habilidades para ouvir e compreender diferentes relatos com respeito.",
+      "reviewed": true
+    }
+  ],
+  "m1": {
+    "objective": "Como podemos registrar e valorizar as histórias, tradições e memórias da comunidade quilombola de Itamatatiua por meio de um mapa?",
+    "need": "Porque é importante preservar a história, a cultura e a identidade da comunidade, evitando que suas memórias e tradições sejam esquecidas pelas próximas gerações.",
+    "decision": "Vamos organizar as informações encontradas e produzir um mapa que destaque os lugares importantes, as histórias e as manifestações culturais da comunidade.",
+    "source": "Moradores antigos, lideranças quilombolas, Associação de Mulheres de Itamatatiua, registros históricos, fotografias e materiais de pesquisa autorizados.",
+    "assumption": "Acreditamos que existem lugares e histórias importantes da comunidade que ainda são pouco conhecidos e que podem revelar mais sobre sua origem, cultura e resistência. Precisamos pesquisar para confirmar."
+  },
+  "m2": {
+    "techniques": [
+      {
+        "id": "t-c3715c0f-ae4e-458c-be16-e3b28cc53073",
+        "role": "principal",
+        "kind": "entrevista",
+        "source": "Uma pessoa responsável pelo acervo ou pela organização dos documentos fictícios.",
+        "purpose": "Entender como as informações são organizadas, registradas e utilizadas, identificando possíveis dificuldades durante a atividade.",
+        "evidence": "Respostas do entrevistado, informações importantes, etapas realizadas e regras utilizadas na organização dos documentos.",
+        "limitation": "entrevista pode não apresentar todas as informações, pois depende das respostas e da memória da pessoa entrevistada.",
+        "justification": "Escolhemos a técnica de entrevista porque ela permite fazer perguntas abertas, entender melhor como a atividade é realizada, conhecer as dificuldades encontradas e obter informações diretamente de quem conhece o assunto.",
+        "responsible": "m-d4a31bd4-f6fb-40da-9506-d4b521a29986"
+      },
+      {
+        "id": "t-1b46ae53-d1df-41dd-b3e3-804b8549db32",
+        "role": "complementar",
+        "kind": "observacao",
+        "source": "espaços, objetos, práticas culturais e atividades da comunidade quilombola de Itamatatiua.",
+        "purpose": "Identificar elementos que preservam a história, a cultura e as tradições da comunidade quilombola.",
+        "evidence": "Registros de práticas culturais, produção de cerâmica, espaços importantes e elementos que representam a memória da comunidade.",
+        "limitation": "observação pode não revelar histórias antigas, significados e lembranças pessoais dos moradores.",
+        "justification": "Escolhemos a observação para conhecer os elementos culturais da comunidade e identificar como eles ajudam a preservar a memória quilombola de Itamatatiua.",
+        "responsible": "m-28dde724-d945-400b-b271-45816560d3ea"
+      },
+      {
+        "id": "t-9a262615-d83b-45b6-a04f-fe6c65ccc8fb",
+        "role": "complementar",
+        "kind": "documental",
+        "source": "Documentos históricos, registros e materiais sobre a história e a cultura da comunidade quilombola de Itamatatiua.",
+        "purpose": "Conhecer a origem da comunidade, sua trajetória histórica e informações sobre suas tradições culturais.",
+        "evidence": "Datas importantes, registros históricos, informações sobre a Associação de Mulheres de Itamatatiua e a produção tradicional de cerâmica.",
+        "limitation": "Os documentos podem não apresentar todas as histórias, lembranças e experiências vividas pelos moradores.",
+        "justification": "Escolhemos a análise documental para encontrar registros históricos que ajudem a conhecer, comprovar e preservar a memória quilombola de Itamatatiua.",
+        "responsible": "m-faeaf319-ba18-4ad5-998c-2dd1e79303f2"
+      }
+    ]
+  },
+  "m3": {
+    "questions": [
+      {
+        "id": "q-cb3fc1d3-4e48-4d0b-9a65-b752a09a5006",
+        "category": "contexto",
+        "text": "Como surgiu a comunidade quilombola de Itamatatiua e quais são os principais acontecimentos da sua história?",
+        "purpose": "Para conhecer a origem da comunidade e compreender sua trajetória histórica."
+      },
+      {
+        "id": "q-c2d9a3a8-1841-4006-a1b0-8a877f1d4a68",
+        "category": "pessoas",
+        "text": "Quem são as pessoas que mais contribuem para preservar a memória e as tradições da comunidade?",
+        "purpose": "Para identificar os moradores e grupos importantes na preservação da história local."
+      },
+      {
+        "id": "q-2e2c8468-5a23-4cb8-9a01-982c4ff37fcf",
+        "category": "processo",
+        "text": "Como as tradições culturais e os conhecimentos antigos são transmitidos entre as gerações?",
+        "purpose": "Para entender como a cultura e os costumes continuam sendo preservados."
+      },
+      {
+        "id": "q-5ea235cf-7481-4598-9917-b33639d50ab7",
+        "category": "problema",
+        "text": "Quais são as maiores dificuldades para preservar a história e as tradições de Itamatatiua?",
+        "purpose": "Para conhecer os desafios enfrentados pela comunidade na preservação de sua memória."
+      },
+      {
+        "id": "q-31ed4f65-9d97-439b-b50a-80067e89f99d",
+        "category": "resultado",
+        "text": "Quais tradições, histórias ou práticas culturais continuam presentes na comunidade atualmente?",
+        "purpose": "Para identificar o que permanece vivo na cultura e na identidade quilombola."
+      },
+      {
+        "id": "q-416ff9e5-fa92-4a91-86c0-4e0d04d0bdca",
+        "category": "validacao",
+        "text": "Como podemos confirmar que as informações registradas sobre a história da comunidade estão corretas?",
+        "purpose": "Para garantir que o mapa apresente informações confiáveis e respeite a memória dos moradores."
+      },
+      {
+        "id": "q-e2a125bf-e94a-4a06-ba5f-f3fdb6d9702a",
+        "category": "fechamento",
+        "text": "Há algo importante que não perguntamos?",
+        "purpose": "Para permitir que o entrevistado compartilhe outras lembranças importantes que ainda não foram mencionadas."
+      }
+    ],
+    "observation": {
+      "activity": "A produção artesanal de cerâmica realizada pelas mulheres da comunidade de Itamatatiua.",
+      "boundaries": "Começa com a preparação do barro e termina com a finalização das peças de cerâmica.",
+      "people": "Artesãs responsáveis pela preparação do material, modelagem, acabamento e organização das peças.",
+      "tools": "Barro, água e ferramentas utilizadas pelas artesãs na produção das peças.",
+      "transfers": "Os conhecimentos sobre a produção são transmitidos entre as artesãs e pelas gerações, por meio do aprendizado e da prática.",
+      "delays": "Podem surgir dificuldades durante a preparação do barro, a modelagem e o acabamento das peças, exigindo ajustes ou correções.",
+      "practice": "esperado é que a produção siga etapas de preparação, modelagem e acabamento. A observação permitirá verificar como essas etapas acontecem na prática.",
+      "record": "Registrar as etapas realizadas, os materiais utilizados, as técnicas de produção e as atividades das artesãs, sem fazer julgamentos pessoais."
+    },
+    "document": {
+      "name": "Ficha de Registro da História e das Tradições Culturais de Itamatatiua (documento fictício).",
+      "author": "Equipe responsável pelo projeto escolar Mapa de Memórias Quilombolas.",
+      "version": "Versão fictícia 1, sem data indicada.",
+      "purpose": "Para registrar informações sobre a história, a cultura, as tradições e as memórias da comunidade quilombola de Itamatatiua.",
+      "terms": "Memória quilombola, patrimônio cultural, tradição oral e produção artesanal de cerâmica.",
+      "rules": "Registrar as informações com clareza, respeitar os relatos dos moradores e preservar a história e a cultura da comunidade.",
+      "gaps": "documento não apresenta datas históricas específicas, fontes dos relatos nem identificação das pessoas responsáveis pelas informações.",
+      "restrictions": "A equipe do projeto e as pessoas autorizadas pela comunidade. O compartilhamento deve respeitar a autorização dos envolvidos.",
+      "unanswered": "Como as histórias, os costumes e os conhecimentos tradicionais de Itamatatiua foram transmitidos entre as gerações?"
+    },
+    "ai": {
+      "used": "",
+      "tool": "",
+      "purpose": "",
+      "prompt": "",
+      "summary": "",
+      "decision": "",
+      "validator": ""
+    }
+  },
+  "m4": {
+    "authorization": {
+      "answer": "na",
+      "decision": "Não realizaremos entrevistas reais nem utilizaremos dados pessoais. A atividade será feita apenas com exemplos fictícios, respeitando a privacidade das pessoas."
+    },
+    "explained": {
+      "answer": "na",
+      "decision": "Em uma atividade real, explicaríamos o objetivo da pesquisa antes de começar, deixando claro que a participação é voluntária e que a pessoa pode recusar."
+    },
+    "refusal": {
+      "answer": "yes",
+      "decision": "Deixaremos claro que a participação é voluntária, que ninguém será obrigado a participar e que a recusa não trará nenhuma consequência negativa para a pessoa."
+    },
+    "recording": {
+      "answer": "no",
+      "decision": "Não faremos gravações, pois não são necessárias. Registraremos as informações por meio de anotações, sem identificar os participantes."
+    },
+    "personal": {
+      "answer": "no",
+      "decision": "Evitaremos colocar nomes completos, endereços, telefones ou qualquer informação que possa identificar alguém."
+    },
+    "substitution": {
+      "answer": "yes",
+      "decision": "Utilizaremos exemplos fictícios e informações sem identificação, preservando a privacidade das pessoas e evitando expor dados reais."
+    },
+    "ai": {
+      "answer": "yes",
+      "decision": "Compartilharemos apenas informações fictícias ou sem identificação, sem incluir nomes, fotos ou dados pessoais reais. Assim, preservaremos a privacidade das pessoas."
+    },
+    "access": "Somente a equipe responsável pelo trabalho e o professor orientador, respeitando a privacidade das informações.",
+    "validator": "Somente a equipe responsável pelo trabalho e o professor orientador, respeitando a privacidade das informações.",
+    "citation": "Vamos informar o título da fonte, o nome do responsável e a versão, quando disponíveis, sem inventar referências.",
+    "publication": "Nomes completos, endereços, telefones, imagens, vozes e outras informações pessoais sem autorização.",
+    "risks": "exposição de dados pessoais, a divulgação sem autorização ou a interpretação incorreta das informações.",
+    "mitigation": "Utilizaremos exemplos fictícios, retiraremos dados que identifiquem pessoas e restringiremos o acesso às informações."
+  },
+  "m5": {
+    "type": "synthetic",
+    "participants": [
+      "m-28dde724-d945-400b-b271-45816560d3ea",
+      "m-d4a31bd4-f6fb-40da-9506-d4b521a29986",
+      "m-faeaf319-ba18-4ad5-998c-2dd1e79303f2"
+    ],
+    "scenario": "Um morador fictício relata uma lembrança antiga sobre a história de uma comunidade quilombola. O relato será usado apenas como exemplo, sem divulgar nomes ou locais específicos.",
+    "roles": "Kaio ficou responsável por apresentar a situação, enquanto os demais integrantes analisaram o exemplo, fizeram perguntas fictícias e anotaram os cuidados necessários.",
+    "worked": "Qual lembrança você tem sobre a história da comunidade?\" Essa pergunta ajudou a compreender melhor o assunto sem direcionar a resposta.",
+    "confusing": "Nenhuma pergunta apresentou dificuldade, pois utilizamos perguntas simples e objetivas na simulação.",
+    "leading": "Não. As perguntas foram elaboradas de forma neutra, sem induzir uma resposta específica.",
+    "sensitive": "Sim. Informações como nomes de moradores, endereços e histórias pessoais precisariam de proteção.",
+    "contradiction": "Não. Como utilizamos um cenário fictício, as informações foram organizadas de forma coerente.",
+    "difficulty": "O mais difícil foi elaborar perguntas claras e evitar informações que pudessem identificar pessoas ou influenciar suas respostas.",
+    "change": "Mudamos uma pergunta para deixá-la mais clara e neutra.",
+    "reason": "Para evitar influenciar as respostas e conseguir informações mais naturais.",
+    "before": "Você acha que a produção de cerâmica é importante para a comunidade?",
+    "after": "Qual é a importância da produção de cerâmica para a história e a cultura da comunidade?",
+    "summary": ""
+  },
+  "m6": {
+    "records": [
+      {
+        "id": "e-f6a9b13a-2e5b-42a6-807a-f61a76a23c5d",
+        "raw": "Um morador fictício relata uma lembrança antiga sobre a história de uma comunidade quilombola. O relato será usado apenas como exemplo, sem divulgar nomes ou locais específicos.",
+        "source": "Um morador fictício relata uma lembrança antiga sobre a história de uma comunidade quilombola. O relato será usado apenas como exemplo, sem divulgar nomes ou locais específicos.",
+        "justification": "Confiança média,pois a informação veio de uma lembrança antiga e ainda precisa ser confirmada por outras fontes",
+        "validator": "Moradores mais antigos da comunidade e pessoas responsáveis pela preservação da história quilombola ",
+        "relation": "Ajuda a conhecer melhor a história da comunidade quilombola e a entender sua origem e tradições ",
+        "restriction": "Não podemos divulgar dados pessoais, informações privados ou relatos sem autorização. Também não devemos apresentar hipóteses como fatos comprovados",
+        "classification": "evidencia",
+        "confidence": "media"
+      },
+      {
+        "id": "e-2c5bb9d0-567c-445e-94ad-ec5b0c73e2fa",
+        "raw": "",
+        "source": "",
+        "justification": "",
+        "validator": "",
+        "relation": "",
+        "restriction": "",
+        "classification": "",
+        "confidence": ""
+      }
+    ],
+    "limitation": "Não foi possível confirmar se a lembrança do morador corresponde exatamente aos acontecimentos histórico, pois o relato é antigo e não apresenta outras fontes de comprovação ",
+    "needs": "O projeto poderá precisar oferecer um espaço para registrar a história da comunidade, preservar as memórias dos moradores e consultar informações históricas com segurança e autorização "
+  },
+  "exportedAt": "2026-12-05T02:51:01.482Z",
+  "score": {
+    "xp": 94,
+    "grade": 9.4
+  }
+}
